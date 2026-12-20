@@ -40,11 +40,13 @@ public E getLast()  {
 public E removeFirst(){
     if (isEmpty())return null;
     E delete= tail.getNext().getElement();
+    if(tail==tail.getNext())
+        tail=null;
+    else {
 
-
-
-
-
+        tail.setNext(tail.getNext().getNext());
+    }
+    size--;
     return delete;
 }
 class Node<E>{
