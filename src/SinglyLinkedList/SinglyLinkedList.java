@@ -33,8 +33,6 @@ public E removeFirst(){
 
     return delete;
 }
-
-
 public void addLast(E element){
     Node<E> newNode=new Node(element,null);
     if(isEmpty())
